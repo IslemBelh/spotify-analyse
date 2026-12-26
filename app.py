@@ -97,7 +97,7 @@ with t4:
     col1, col2 = st.columns(2)
     with col1:
         g = (d.groupby("main_genre")
-             .agg(nb=("id", "count"), pop=("popularity", "mean"))
+             .agg(nb=("popularity", "count"), pop=("popularity", "mean"))
              .query("nb >= 200").nlargest(10, "pop").reset_index())
         fig, ax = plt.subplots()
         sns.barplot(data=g, x="pop", y="main_genre", hue="main_genre",
