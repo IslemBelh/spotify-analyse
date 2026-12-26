@@ -16,7 +16,7 @@ def charger():
 df = charger()
 
 # ---------- En-tête ----------
-st.title("🎵 Analyse de 420 000 morceaux Spotify")
+st.title(f"🎵 Analyse de {len(df):,} morceaux Spotify".replace(",", " "))
 st.markdown("**Question : qu'est-ce qui rend un morceau populaire, "
             "et comment la musique a-t-elle évolué depuis 1950 ?**")
 
